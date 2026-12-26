@@ -1,3 +1,3 @@
 # Galaxy 
-Colourful galaxy built using Python
+Colourful galaxy built using Python.
 
